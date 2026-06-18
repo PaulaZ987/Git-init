@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo 待办清单</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>待办清单</h1>
+      <p class="subtitle">记录任务，专注当下</p>
+    </header>
+
+    <main class="main">
+      <form id="todo-form" class="todo-form" autocomplete="off">
+        <input
+          type="text"
+          id="todo-input"
+          class="todo-input"
+          placeholder="添加新任务…"
+          maxlength="200"
+          aria-label="新任务"
+        >
+        <button type="submit" class="btn btn-add">添加</button>
+      </form>
+
+      <div class="toolbar">
+        <div class="filters" role="tablist" aria-label="筛选任务">
+          <button type="button" class="filter-btn active" data-filter="all">全部</button>
+          <button type="button" class="filter-btn" data-filter="active">进行中</button>
+          <button type="button" class="filter-btn" data-filter="completed">已完成</button>
+        </div>
+        <span id="todo-count" class="todo-count">0 项待办</span>
+      </div>
+
+      <ul id="todo-list" class="todo-list" aria-live="polite"></ul>
+
+      <div id="empty-state" class="empty-state hidden">
+        <span class="empty-icon">✓</span>
+        <p>暂无任务，添加一条开始吧</p>
+      </div>
+
+      <footer class="footer">
+        <button type="button" id="clear-completed" class="btn btn-clear" disabled>
+          清除已完成
+        </button>
+      </footer>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
