@@ -13,7 +13,7 @@
   --border: #2d3a4f;
   --text: #e8edf4;
   --text-muted: #8b9cb3;
-  --accent: #5b8def;
+  --accent: #f112a7;
   --accent-hover: #4a7ae0;
   --success: #3dd68c;
   --danger: #f07178;
@@ -87,7 +87,7 @@ body {
 
 .todo-input:focus {
   border-color: var(--accent);
-  box-shadow: 0 0 0 3px rgba(91, 141, 239, 0.25);
+  box-shadow: 0 0 0 3px rgba(231, 11, 165, 0.938);
 }
 
 .btn {
